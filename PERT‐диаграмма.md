@@ -1,1 +1,1 @@
-![teamdev drawio](https://github.com/user-attachments/assets/dae489cf-e60b-4634-a000-8e5d6a9431af)
+![teamdev](https://github.com/user-attachments/assets/4b90ecea-0267-476f-ba0d-8431676bc75a)
